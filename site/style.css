@@ -157,3 +157,5 @@ section { padding: 4rem 0; scroll-margin-top: var(--header-h); }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.cover {display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:1rem}
